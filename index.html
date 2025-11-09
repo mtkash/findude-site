@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>FinduDe — Personal Finance Habit Analyzer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Upload a CSV of expenses and get tiny, honest insights. Privacy-first. Open-source.">
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Helvetica,Arial,sans-serif;margin:0;background:#0b0f19;color:#e8ecf1}
+    .wrap{max-width:980px;margin:0 auto;padding:32px}
+    .nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
+    .btn{padding:12px 18px;border-radius:12px;border:1px solid #3a4157;text-decoration:none;color:#e8ecf1}
+    .btn.primary{background:#5865f2;border-color:#5865f2}
+    .hero{padding:48px 0}
+    h1{font-size:40px;margin:0 0 12px}
+    p{line-height:1.6;color:#b9c2cf}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+    .card{background:#121728;border:1px solid #20263a;padding:18px;border-radius:16px}
+    footer{margin-top:48px;padding:24px 0;color:#93a0b4}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <strong>FinduDe</strong>
+      <div>
+        <a class="btn" href="https://github.com/YOUR-USER/findude-analyzer" target="_blank">GitHub</a>
+        <a class="btn primary" href="https://findude-analyzer.streamlit.app" target="_blank">Try the Analyzer</a>
+      </div>
+    </div>
+
+    <section class="hero">
+      <h1>Spend smarter with tiny, honest insights.</h1>
+      <p>Upload a CSV of expenses. See category breakdowns, weekend vs weekday trends, and 3 habit suggestions. 
+      <br>No sign-up. Your data stays with you.</p>
+      <p>
+        <a class="btn primary" href="https://findude-analyzer.streamlit.app" target="_blank">Try the Analyzer</a>
+        <a class="btn" href="https://github.com/YOUR-USER/findude-analyzer" target="_blank">View Source</a>
+      </p>
+    </section>
+
+    <section class="grid">
+      <div class="card"><strong>Auto-categorize</strong><br>Understands common Indian merchants (Zomato, Swiggy, Uber, Netflix...).</div>
+      <div class="card"><strong>Trends</strong><br>By month + weekend vs weekday to see patterns.</div>
+      <div class="card"><strong>Plain-English tips</strong><br>3 small suggestions you can actually follow.</div>
+      <div class="card"><strong>Privacy-first</strong><br>Runs on your input; no server storage.</div>
+    </section>
+
+    <footer>© 2025 FinduDe • Built by me • <a class="btn" href="mailto:you@example.com">Contact</a></footer>
+  </div>
+</body>
+</html>
